@@ -107,12 +107,14 @@ If you are unsure if your change is suitable, please use a pull request.
 
 #### Obtaining source code
 
-* **Preferred:** Using a **non** rolling (auto generated) tarball, HTTPS --> HTTP --> FTP is the preferred order of download protocols.  
+* **Preferred way:** Using a **non** rolling (auto generated) tarball, HTTPS --> HTTP --> FTP is the preferred order of download protocols.  
     **Always** try to use the smallest tarball available, xz --> bz2 --> gz in that order.  
-    Using **HTTPS**: Make sure it uses proper SSL certificates.  
-    Usage of mirror sites is **encouraged**, preferably from different continents. Try to keep it within 3-5 sites in total and always keep official project site itself as a **last resort**.     
+    **HTTPS:** Make sure it uses proper SSL certificates.  
+    Usage of mirror sites is **encouraged**, preferably from different continents. Try to keep it within 3-5 sites in total and always keep official project site itself as a **last resort**.    
+
 * **Last resort:** If there's no tarball and you need to clone a repo you're adviced to use HTTPS or HTTP over the VCS's native protocol.  
     Many LEDE/OpenWrt users are behind corporate firewalls which disallow GIT/SVN etc native traffic. Always use **xz** as preferred format of tarball.
+
 * **File name:** Currently there's no way of renaming tarballs so use your common sense.  
     If provided tarball is named `v.1.3.4.tar.gz` or similar making it indistinguishable it's not suitable as source and you should clone the code instead.
 * **Checksums:** Despite the name `PKG_MD5SUM:=`does accept SHA256 checksums and is preferred over MD5 due to increased security.
@@ -126,4 +128,4 @@ Some use-case examples and how to deal with `PKG_REVISION`:
 
 * Fixed a typo in the maintainer's mail address -> `PKG_RELEASE` stays unchanged
 * Added a `--disable-acl` to the configure arguments -> `PKG_RELEASE` is incremented
-* Updated libfoo from version ´0.2.1` to `0.2.2` -> `PKG_RELEASE` is reset to `1` and `PKG_VERSION` set to `0.2.2`
+* Updated libfoo from version `0.2.1` to `0.2.2` -> `PKG_RELEASE` is reset to `1` and `PKG_VERSION` set to `0.2.2`
