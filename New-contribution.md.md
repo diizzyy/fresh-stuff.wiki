@@ -43,6 +43,8 @@ If you are unsure if your change is suitable, please use a pull request.
 
 ### Makefile
 
+Try to keep dependencies at a minimum, many devices have limited flash where 100kbyte or even less could be crucial. If possible try to modularize your package, this will help reducing the size of the overall install and help users to save space on targets with limited flash. Given the above man pages and documentation are also strongly recommended to be omitted.
+
 #### Maintainer and licensing
 
 * Historically, packages for OpenWrt or LEDE used to contain a copyright notice at the top of the Makefile.
