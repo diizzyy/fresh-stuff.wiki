@@ -59,11 +59,11 @@ Try to keep dependencies at a minimum, many devices have limited flash where 100
      When adding new packages please don't simply copy the statement from another package but add your own in the following form:  
     Example: `# Copyright (c) 2016 Joe Random <joe@example.org>`
 
-* A PKG_MAINTAINER definition listing either yourself or another person in the field.  
+* A `PKG_MAINTAINER` definition listing either yourself or another person in the field.  
     Example: `PKG_MAINTAINER:= Joe D. Hacker <jdh@jdhs-email-provider.org>`  
-* A PKG_LICENSE tag declaring the main license of the package.  
+* A `PKG_LICENSE` tag declaring the main license of the package.  
     Example: `PKG_LICENSE:=GPL-2.0+`  
-* An optional PKG_LICENSE_FILES tag including the filenames of the license-files in the source-package.  
+* An optional `PKG_LICENSE_FILES` tag including the filenames of the license-files in the source-package.  
     Example: `PKG_LICENSE_FILES:=COPYING`
 
     | Full Name | Identifier  |
