@@ -12,7 +12,7 @@ Like the LEDE/OpenWrt open source projects anyone is free to submit a new or mai
 * Dependencies should also be submitted and/or already be available (your package(s) should compile successfully in the end).  
     Please also test with "Compile with full language support" found under "General Build Settings" set if language support is relevant to your package.
 
-#### Obtaining commit access:
+### Obtaining commit access:
 
 Please include your request for commit access in your next pull request or ticket. This will be based upon the history of useful contributions to this repository and/or LEDE/OpenWrt.
 
@@ -106,7 +106,6 @@ Try to keep dependencies at a minimum, many devices have limited flash where 100
 
     Complete list can be found at: <http://spdx.org/licenses>
 
-
 #### Obtaining source code
 
 * **Preferred way:** Using a **non** rolling (auto generated) tarball, HTTPS --> HTTP --> FTP is the preferred order of download protocols.  
@@ -120,7 +119,6 @@ Try to keep dependencies at a minimum, many devices have limited flash where 100
 * **File name:** Currently there's no way of renaming tarballs so use your common sense.  
     If provided tarball is named `v.1.3.4.tar.gz` or similar making it indistinguishable it's not suitable as source and you should clone the code instead.
 * **Checksums:** Despite the name `PKG_MD5SUM:=`does accept SHA256 checksums and is preferred over MD5 due to increased security.
-
 
 #### Updating/Modifing a package
 
