@@ -8,7 +8,8 @@ Like the LEDE/OpenWrt open source projects anyone is free to submit a new or mai
 ### General guidelines
 
 * Codebase is still maintained by the upstream author(s), no "dead end" forks.  
-    If you need additional functionality provided by a fork it should be submitted as a patch.
+    If you need additional functionality provided by a fork it should be submitted as a patch.  
+    Also, if you do add patches make sure to clearly explain in the commit what the purpose is. 
 * Dependencies should also be submitted and/or already be available (your package(s) should compile successfully in the end).  
     Please also test with "Compile with full language support" found under "General Build Settings" set if language support is relevant to your package.
 
