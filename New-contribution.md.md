@@ -72,7 +72,7 @@ Try to keep dependencies at a minimum, many devices have limited flash where 100
 
 * **Preferred way:** Using a **non** rolling (auto generated) tarball, HTTPS --> HTTP --> FTP is the preferred order of download protocols.  
     **Always** try to use the smallest tarball available, xz --> bz2 --> gz in that order.  
-    **HTTPS:** Make sure it uses proper SSL certificate, if selfsigned use HTTP or FTP instead.  
+    **HTTPS:** Make sure the site uses proper SSL certificate, if selfsigned use HTTP or FTP instead.  
     Usage of mirror sites are **encouraged**, preferably from different continents. Try to keep it within 3-5 sites in total and always keep official project site itself as a **last resort**.    
 
 * **Last resort:** If there's no tarball and you need to clone a repo you're advised to use HTTPS or HTTP over the VCS's native protocol.  
