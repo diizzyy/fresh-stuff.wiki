@@ -1,10 +1,10 @@
 WRT3200ACM running LEDE
 
-SoX: 14.4.2
-libFLAC: 1.3.2
-ffmpeg: 3.2.6 (arm, neon, vfp, fpu enabled, no size optimization)
-LAME: 3.99.5
-mpg123: 1.25.2 (arm + neon optimization)
+SoX: 14.4.2  
+libFLAC: 1.3.2  
+ffmpeg: 3.2.6 (arm, neon, vfp, fpu enabled, no size optimization)  
+LAME: 3.99.5  
+mpg123: 1.25.2 (arm + neon optimization)  
 
 * **Decoding FLAC to wav**
 
