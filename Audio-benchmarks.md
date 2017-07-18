@@ -121,7 +121,7 @@ Elapsed (wall clock) time (h:mm:ss or m:ss): 0m 2.87s
 Maximum resident set size (kbytes): 18464
 ```
 
-madplay:
+madplay (via libmad):
 ```
 Command being timed: "madplay --output=sample-enc-lame-dec-madplay.wav sample-enc-lame.mp3"
 User time (seconds): 4.29
