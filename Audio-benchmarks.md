@@ -7,7 +7,7 @@ LAME: 3.99.5
 mpg123: 1.25.2 (arm + neon optimization)  
 madplay: 0.15.2b (libmad 0.15.1b)
 
-* **Decoding FLAC to wav**
+### **Decoding FLAC to wav**
 
 SoX (via libFLAC):
 ```
@@ -39,7 +39,7 @@ Elapsed (wall clock) time (h:mm:ss or m:ss): 0m 0.91s
 Maximum resident set size (kbytes): 17808
 ```
 
-* **Encoding from wav to MP3**
+### **Encoding from wav to MP3**
 
 LAME:
 ```
@@ -79,7 +79,7 @@ Elapsed (wall clock) time (h:mm:ss or m:ss): 0m 27.21s
 Maximum resident set size (kbytes): 22112
 ```
 
-* **Decoding MP3 to wav**
+### **Decoding MP3 to wav**
 
 LAME (builtin):
 ```
