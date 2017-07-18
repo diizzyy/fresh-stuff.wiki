@@ -1,6 +1,12 @@
 WRT3200ACM running LEDE
 
-**Decoding FLAC to wav**
+SoX: 14.4.2
+libFLAC: 1.3.2
+ffmpeg: 3.2.6 (arm, neon, vfp, fpu enabled, no size optimization)
+LAME: 3.99.5
+mpg123: 1.25.2 (arm + neon optimization)
+
+* **Decoding FLAC to wav**
 
 SoX (via libFLAC):
 ```
@@ -21,7 +27,7 @@ Percent of CPU this job got: 172%
 Elapsed (wall clock) time (h:mm:ss or m:ss): 0m 0.90s
 Maximum resident set size (kbytes): 18064
 ```
-**Encoding from wav to MP3**
+* **Encoding from wav to MP3**
 
 LAME:
 ```
@@ -52,7 +58,7 @@ Percent of CPU this job got: 99%
 Elapsed (wall clock) time (h:mm:ss or m:ss): 0m 27.22s
 ```
 
-**Decoding MP3 to wav**
+* **Decoding MP3 to wav**
 
 LAME (builtin):
 ```
