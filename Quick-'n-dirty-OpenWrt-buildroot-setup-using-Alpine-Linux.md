@@ -1,8 +1,8 @@
-* Download Extended x86_64
-http://dl-cdn.alpinelinux.org/alpine/v3.10/releases/x86_64/alpine-extended-3.10.1-x86_64.iso
+* Download Extended x86_64  
+https://alpinelinux.org/downloads/
 
 * Create a VM with ~2+ cores (it'll be very slow otherwise) and at least 1G of RAM, 2G preferably  
-For with it's worth, here are my settings in Hyper-V:  
+For what it's worth, here are my settings in Hyper-V:  
 Machine type: "Generation 2" (UEFI support)  
 No "Dynamic Memory"  
 Secure Boot disabled  
