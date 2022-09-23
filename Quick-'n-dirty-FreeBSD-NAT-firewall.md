@@ -80,7 +80,7 @@ Blocky's `rc.d` script expects config file to be located at ```/usr/local/etc/bl
 The sample file should get you going but you need to change Port to 192.168.4.1 in it.  
 See https://0xerr0r.github.io/blocky/configuration/ for detailed documentation  
 
-Edit `/etc/rc.conf` (add)
-    blocky_enable="YES"
+Edit `/etc/rc.conf` (add)  
+`blocky_enable="YES"`  
 
 Reference: https://docs.freebsd.org/en/books/handbook/config/index.html#config-tuning
