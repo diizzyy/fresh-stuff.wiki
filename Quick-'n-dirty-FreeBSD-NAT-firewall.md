@@ -66,7 +66,7 @@ authoritative;
 #		fixed-address 192.168.4.15;
 #	}
 ```
-OpenBSD's dhcpd (server) supports in most cases the same syntax as ISC's. Refer to `man dhcd.conf` for more documentation
+OpenBSD's dhcpd (server) supports in most cases the same syntax as ISC's. Refer to `man dhcpd.conf` for more documentation
 
 Edit `/etc/rc.conf` (add) and replace `int_if` with your internal network card
 
