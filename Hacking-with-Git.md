@@ -1,6 +1,6 @@
 Here's an alternative to using branches if you're concerned about by mistake pushing bad commits and/or changes to the ports repo using two separate repos, one **dev** and one **commit**.
 
-## Concept
+## Legend
 * Tracked file(s)  
   Files that git is already aware of (exiting files in a repo)
 * Cached file(s)  
