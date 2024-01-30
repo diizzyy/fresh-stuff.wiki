@@ -11,7 +11,7 @@ This is where you do all work/development/testing and generating patches with co
 For the sake of simplicity let's use `/usr/ports`
 
 `git clone https://git.FreeBSD.org/ports.git /usr/ports`  
-While it mainly affects initial pull (download) https://codeberg.org/FreeBSD/freebsd-ports.git is a lot faster for me (tm).
+While it mainly affects initial pull (download) https://codeberg.org/FreeBSD/freebsd-ports.git is a lot faster for me.
 
 ## Basic commands
 
