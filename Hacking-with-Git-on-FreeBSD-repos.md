@@ -68,33 +68,32 @@ In addition to the above you'll likely find it easier to set an editor such as `
 
 * `git apply <MyPatchFile>`
    Applies patch file without any meta data   
-   Note: Git is very noise about white space in patch issues but these can in general safely be ignored
+   Note: Git is very noisy about whitespace when applying patches but these warnings can in general safely be ignored
 * `git commit -a -m "A/B: Foo"`
-   Initialize the process if committing non cached **or** cached changes. Git will assume that you're the sole author of the change(s), if not you should use the command below. `A/B:` represents the path and `Foo` the title (summary) of your commit message
-   Tip: Pay attention to the bottom as it will list files changed by this commit
+   Initialize the process of committing non cached **or** cached changes. Git will assume that you're the sole author of the change(s), if not you should use the command below. `A/B:` represents the path and `Foo` the title (summary) of your commit message
+   Tip: Pay attention to the bottom as it will list files modified by the commit
 * `git commit -a -m "A/B: Foo" --author "John Doe <jd@dishracksrules.org>"`  
    Same as above but the `--author` part refers to author of the patch other than the committer
 * `git commit --amend`  
-   Allows you to edit the commit message of the **most recent** commit in your tree. You can not edit author meta data, in that case you need to revert the commit and start over using git reset`.
+   Allows you to edit the commit message of the **most recent** commit in your tree. You can not edit author meta data however, in that case you need to revert and start over using git reset`.
 * `git reset --hard <HASH>`  
-   Reset all changes and revert to referred hash (use full hash)
+   Reset all changes and revert repo to referred hash (use full hash)
 * `git am <MyPatchFile>`  
    Applies patch file with a single commit or multiple with meta data.   
-   Tip: Be a bit careful using this one as meta data wont always be correct.
+   Tip: Be a bit careful using this one as meta data wont always necessarily be correct.
 * `git pull --rebase`  
-   Pulls in all new changes **and** tries to apply your **local commits** on top of the new commits (from upstream repo).  
-   To keep it simple only use this when trying to push local commits and when git errors out because your tree is not up to date.   If you don't have any local changes always use `git pull --ff-only` instead. As a rule of thumb always execute `git pull --ff-only` before applying patches to the tree.
+   Pulls in all new changes **and** tries to apply your **local commits** on top of the new commits in upstream repo.  
+   To keep it simple only use this when trying to push local commits and git errors out because your tree is not up to date. If you don't have any local changes always use `git pull --ff-only` instead. A good practice is to always execute `git pull --ff-only` before applying patches to the tree.
 * `git log`  
    List commits sorted by newest first
 * `git push -v freebsd`  
-   Push your local changes upstream, always use this by default unless you have committed patches with other authors than yourself. You'll get an erorr about it if you're trying to push commits with other authors.
+   Push your local changes upstream, always use this by default unless you have committed patches with other authors than yourself. You'll get an error about it if you're trying to push commits with other authors.
 * `git push --push-option=confirm-author -v freebsd`  
    Same as above but allows commits with other authors than yourself
   
-## When things don't as planned (WIP)
+## When things don't go as planned (to be added)
 `git format-patch -1 HEAD`   
 `git rebase -i HEAD~2`
-
 
 # Examples
 
