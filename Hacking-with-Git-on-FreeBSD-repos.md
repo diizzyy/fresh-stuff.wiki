@@ -1,4 +1,4 @@
-Here's an alternative to using branches if you're concerned about by mistake pushing bad commits and/or changes to the ports repo using two separate repos, one **dev** and one **commit**.
+Here's an alternative to using branches if you're concerned about by mistake pushing bad commits and/or changes to the ports repo using two separate repos, one **dev** and one **commit**. See this a minimal guide on how to perform most common issues, it will never cover more adviced git operations or cover any possible scenario.
 
 ## Legend
 * Tracked file(s)  
