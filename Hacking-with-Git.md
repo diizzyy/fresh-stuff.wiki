@@ -32,9 +32,9 @@ Initially there will be 3 commands you need to care about (high-level commands (
    Will add and update all files including subdir(s) in current path   
    **Strongly** recommend is that you do not make a habit of using it in root dir simply because you're likely to add files unintentionally   especially if you're working on multiple ports, only use it in a specific port directory.
    It'll also ignore any changes you've done to existing files outside the path so you need to add those as well, see [Example 2](#example-2).
-   If you added a file by mistake you can also remove it from that cache by removing the file and run `git add .`
+   If you added a file by mistake you can also remove it from that cache by removing the file and executing `git add .`.
 * `git add <MyNewFile>`  
-   Despite its name it actually does two things, add a specific file to your cache OR update an existing one (if you've executed `git add` earlier)
+   Despite its name it actually does two things, add a specific file to your cache **or** update an existing one (if you've executed `git add` earlier)
 * `git reset --hard HEAD`  
    Will reset any changes made to tracked files and ones in your cache, it will not however remove or reset files that you have in a directory but not added by using `git add`.  
 
@@ -43,6 +43,17 @@ Initially there will be 3 commands you need to care about (high-level commands (
 
 
 # Examples
+
+## Example 1
+
+Update port with existing files and/or remove existing ones
+
+```
+cd /usr/ports/multimedia/musicpuff
+...
+rm -rf files
+git diff > /home/jigglypuff/musicpuff-port.patch
+```
 
 ## Example 2
 
