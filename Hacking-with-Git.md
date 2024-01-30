@@ -41,6 +41,8 @@ Initially there will be 3 commands you need to care about (high-level commands (
 ### Caution: 
    While git in general is pretty smart it will not track updates in files you've added using `git add` so you need to execute `git add .` or  `git add <MyNewFile>` again to update the cache.
 
+## Create a commit repo
+To be added
 
 # Examples
 
