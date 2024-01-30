@@ -53,14 +53,14 @@ In addition to the above you'll likely find it easier to set an editor such as `
    Applies patch file without any meta data   
    Note: Git is very noisy about whitespace when applying patches but these warnings can in general safely be ignored
 * `git commit -a -m "A/B: Foo"`
-   Initialize the process of committing non cached **or** cached changes. Git will assume that you're the sole author of the change(s), if not you should use the command below. `A/B:` represents the path and `Foo` the title (summary) of your commit message
+   Initialize the process of committing non cached **or** cached changes. Git will assume that you're the sole author of the change(s), if not you should use the command below. `A/B:` represents the path and `Foo` the title (summary) of your commit message.  
    Tip: Pay attention to the bottom as it will list files modified by the commit
 * `git commit -a -m "A/B: Foo" --author "John Doe <jd@dishracksrules.org>"`  
    Same as above but the `--author` part refers to author of the patch other than the committer
 * `git commit --amend`  
-   Allows you to edit the commit message of the **most recent** commit in your tree. You can not edit author meta data however, in that case you need to revert and start over using git reset`.
+   Allows you to edit the commit message of the **most recent** commit in your tree. You can not edit author meta data however, in that case you need to revert and start over using `git reset`.
 * `git reset --hard <HASH>`  
-   Reset all changes and revert repo to referred hash (use full hash)
+   Reset all changes and revert repo to referred hash (full)
 * `git am <MyPatchFile>`  
    Applies patch file with a single commit or multiple with meta data.   
    Tip: Be a bit careful using this one as meta data wont always necessarily be correct.
