@@ -43,7 +43,7 @@ Initially there will be 4 commands you need to care about (high-level commands (
    This is handly because you don't want your tree to diverge
 
 ### Caution 
-   While git in general is pretty smart it will not track updates in files you've added using `git add`. In that case you need to execute `git add .` or  `git add <MyNewFile>` again to update the cache.
+   While git in general is pretty smart it will not track updates in files you've added using `git add`. In that case you need to execute `git add .` or  `git add <MyNewFile>` again to refresh the cache.
 
 ## Create a commit repo
 
