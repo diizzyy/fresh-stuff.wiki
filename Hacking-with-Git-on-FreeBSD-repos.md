@@ -1,4 +1,4 @@
-Here's an alternative to using branches if you're concerned about by mistake pushing bad commits and/or changes to the ports repo using two separate repos, one **dev** and one **commit**. See this a minimal guide on how to perform most common issues, it will never cover more adviced git operations or cover any possible scenario.
+Here's an alternative to using branches if you're concerned about by mistake pushing bad commits and/or changes to the ports repo using two separate repos, one **dev** and one **commit**. See this a minimal guide on how to perform most common issues, it will never cover more advanced git operations or every possible scenario.
 
 ## Legend
 * Tracked file(s)  
@@ -16,12 +16,6 @@ While it mainly affects initial pull (download) https://codeberg.org/FreeBSD/fre
 ## Basic commands
 
 Initially there will be 4 commands you need to care about (high-level commands (porcelain) as git documentation refers them as) for the dev repo and a few variants:  
-`git diff`  
-`git diff --cached`  
-`git add .`  
-`git add <MyNewFile>`  
-`git reset --hard HEAD`  
-`git pull --ff-only`  
 
 * `git diff`  
    Generates a "friendly" patch which also works with FreeBSD's patch utiity in base.  
@@ -54,17 +48,6 @@ In addition to the above you'll likely find it easier to set an editor such as `
 `git config core.editor "nano"`
 
 ## A few new commands
-
-`git apply <MyPatchFile>`  
-`git commit -a -m "A/B: Foo"`  
-`git commit -a -m "A/B: Foo" --author "John Doe <jd@dishracksrules.org>"`  
-`git commit --amend`  
-`git reset --hard <HASH>`  
-`git am <MyPatchFile>`  
-`git pull --rebase`  
-`git log`  
-`git push -v freebsd`  
-`git push --push-option=confirm-author -v freebsd`  
 
 * `git apply <MyPatchFile>`
    Applies patch file without any meta data   
