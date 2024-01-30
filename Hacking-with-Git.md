@@ -59,7 +59,7 @@ git diff > /home/jigglypuff/musicpuff-port.patch
 
 ## Example 2
 
-New port (with Makefile etc already done)
+New port (with Makefile etc already created)
 
 ``` 
 cd /usr/ports/multimedia/musicpuff
