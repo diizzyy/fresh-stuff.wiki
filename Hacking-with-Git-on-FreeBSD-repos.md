@@ -62,7 +62,7 @@ In addition to the above you'll likely find it easier to set an editor such as `
 `git reset --hard <HASH>`  
 `git am <MyPatchFile>`  
 `git pull --rebase`  
-`git log`
+`git log`  
 `git push -v freebsd`  
 `git push --push-option=confirm-author -v freebsd`  
 
@@ -84,14 +84,16 @@ In addition to the above you'll likely find it easier to set an editor such as `
 * `git pull --rebase`  
    Pulls in all new changes **and** tries to apply your **local commits** on top of the new commits (from upstream repo).  
    To keep it simple only use this when trying to push local commits and when git errors out because your tree is not up to date.   If you don't have any local changes always use `git pull --ff-only` instead. As a rule of thumb always execute `git pull --ff-only` before applying patches to the tree.
-* `git log`
+* `git log`  
    List commits sorted by newest first
-* `git push -v freebsd`
+* `git push -v freebsd`  
    Push your local changes upstream, always use this by default unless you have committed patches with other authors than yourself. You'll get an erorr about it if you're trying to push commits with other authors.
 * `git push --push-option=confirm-author -v freebsd`  
    Same as above but allows commits with other authors than yourself
   
-
+## When things don't as planned (WIP)
+`git format-patch -1 HEAD`   
+`git rebase -i HEAD~2`
 
 
 # Examples
@@ -117,4 +119,16 @@ git add .
 cd ..
 git add Makefile
 git diff --cached > /home/jigglypuff/musicpuff-port.patch
+```
+
+## Example 3
+
+Apply patch, commit, review and push
+
+```
+cd /home/jigglypuff/commit-repo/ports
+git apply /home/jigglypuff/musicpuff-port.patch
+git commit -a -m "A/B: Foo"
+git log
+git push -v freebsd
 ```
