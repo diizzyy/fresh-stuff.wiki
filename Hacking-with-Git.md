@@ -24,7 +24,7 @@ Initially there will be 3 commands you need to care about (high-level commands (
 
 * `git diff`  
    Generates a "friendly" patch which also works with the built-in patch utiity.  
-   It will **not** work if you've used `git add` or keep track of new files.  
+   It will **not** work if you've used `git add` to add new files.  
 * `git diff --cached`  
    Will only work (as you'd expect it work) if you've used `git add` to add files / directories  
    It can also generate git specific patches that moves files around however `patch` in base will ignore such operations  
@@ -34,7 +34,7 @@ Initially there will be 3 commands you need to care about (high-level commands (
    It'll also ignore any changes you've done to existing files outside the path so you need to add those as well, see [Example 2](#example-2).
    If you added a file by mistake you can also remove it from that cache by removing the file and executing `git add .`.
 * `git add <MyNewFile>`  
-   Despite its name it actually does two things, add a specific file to your cache **or** update an existing one (if you've executed `git add` earlier)
+   Despite its name it actually does two things, add a specific file to your cache **or** update an existing one if you've executed `git add` earlier.
 * `git reset --hard HEAD`  
    Will reset any changes made to tracked files and ones in your cache, it will not however remove or reset files that you have in a directory but not added by using `git add`.  
 
