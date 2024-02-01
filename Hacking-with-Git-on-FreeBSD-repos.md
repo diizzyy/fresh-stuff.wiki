@@ -58,7 +58,7 @@ In addition to the above you'll likely find it easier to set an editor such as `
 * `git commit -a -m "A/B: Foo" --author "John Doe <jd@dishracksrules.org>"`  
    Same as above but the `--author` part refers to author of the patch other than the committer
 * `git commit --amend`  
-   Allows you to edit the commit message of the **most recent** commit in your tree. You can not edit author meta data however, in that case you need to revert and start over using `git reset`.
+   Allows you to edit the commit message of the **most recent** commit in your tree. You can not edit author meta data however, in that case you need to use `git commit --amend --author="John Doe <jd@dishracksrules.org>"`.
 * `git reset --hard <HASH>`  
    Reset all changes and revert repo to referred hash (full)
 * `git am <MyPatchFile>`  
