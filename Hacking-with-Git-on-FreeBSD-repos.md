@@ -74,9 +74,12 @@ In addition to the above you'll likely find it easier to set an editor such as `
 * `git push --push-option=confirm-author -v freebsd`  
    Same as above but allows commits with other authors than yourself
   
-## When things don't go as planned (to be added)
-`git format-patch -1 HEAD`   
-`git rebase -i HEAD~2`
+## When things don't go as planned (more to be added)
+* `git format-patch -1 HEAD`
+Exports your latest commit with metadata included
+
+* `git rebase -i HEAD~2`
+Allows you two merge (squash) the two latest commits into one, this can and should only be used in your local repo before pushing.
 
 # Examples
 
